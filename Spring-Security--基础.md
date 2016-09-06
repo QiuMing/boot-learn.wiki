@@ -20,6 +20,11 @@ protected void configure(HttpSecurity http) throws Exception;
 ## 常用拦截器
 
 ## 常用注解
+* JSR-250 注解
+
+* @Secured 注解
+
+* 基于表达式(Spring EL)的注解(上面两个是从2.0开始，这个是从3.0开始支持)
 
 ## code demo
 
